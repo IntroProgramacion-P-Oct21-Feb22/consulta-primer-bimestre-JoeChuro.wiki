@@ -23,60 +23,28 @@ En conclusión, Python es un lenguaje de programación de alto nivel, que si uti
 
 ¿Qué empresas utilizan Python?
 
+Python es un lenguaje de programación de uso general que se puede utilizar en el desarrollo de aplicaciones web, IA, aprendizaje automático, sistemas operativos, aplicaciones móviles y videojuegos. 
 
+Aquí están las principales empresas que utilizan Python:
 
+* Instagram
+* Google
+* Netflix
+* Spotify
+* DropBox
+* Amazon
+* Reddit
 
+¿Cuál es es su proceso de instalación?
 
+1. Descargar Pycharm de esta url
+https://www.jetbrains.com/es-es/pycharm/
+2. Ejecutar el archivo ".exe" descargado
+3. Hacer el proceso de instalación aceptando los términos y escogiendo lugar de destino
+4.Ejecutar el programa
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+Ejemplos en Pycharm con Lenguaje Python
+https://drive.google.com/drive/folders/1kG2QSX7DRzIBE1kVZc-BeO_AokkfTS0Q?usp=sharing
 
 Bibliografia
 Santander Universidades. (2021, 27 octubre). ¿Qué es Python? | Blog. Becas Santander. https://www.becas-santander.com/es/blog/python-que-es.html
@@ -84,3 +52,54 @@ Santander Universidades. (2021, 27 octubre). ¿Qué es Python? | Blog. Becas San
 R.L. (2019, 14 febrero). 1.3. Ventajas y desventajas — Materiales del entrenamiento de programación en Python - Nivel básico. Covantec. Recuperado 27 de noviembre de 2021, de https://entrenamiento-python-basico.readthedocs.io/es/latest/leccion1/ventajas_desventajas.html
 
 Vasquez, F. (2021, 22 noviembre). Ventajas y Desventajas de Python. KeepCoding. Recuperado 27 de noviembre de 2021, de https://keepcoding.io/blog/ventajas-y-desventajas-de-python/#Desventajas_de_Python
+
+Cesar, J. (2020, 13 septiembre). Las 10 principales empresas de tecnología que utilizan Python en sus productos. Facialix. Recuperado 27 de noviembre de 2021, de https://blog.facialix.com/las-10-principales-empresas-de-tecnologia-que-utilizan-python-en-sus-productos/
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
